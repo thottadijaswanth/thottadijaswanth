@@ -1,20 +1,18 @@
 <div align="center">
 
 <a href="https://github.com/thottadijaswanth">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1100&color=00FF88&center=true&vCenter=true&width=640&height=45&lines=%3E+whoami+%3A%3A+jaswanth_thottadi;Software+Developer+%26+Problem+Solver;Java+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Building+Practical+Full-Stack+%26+AI+Systems" alt="Typing SVG" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Jaswanth Thottadi — Software Developer | Problem Solver" />
 </a>
 
-<h1>Jaswanth Thottadi</h1>
-
-<p>
-  <sub>Software Developer &nbsp;·&nbsp; Problem Solver &nbsp;·&nbsp; Full-Stack &amp; Cross-Platform Builder</sub>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=640&height=34&lines=%24+java+--+dsa+--+full-stack-engineering;%24+building+web%2C+cross-platform+%26+ai+systems;%24+turning+ideas+into+working+software" alt="Typing Animation" />
 
 </div>
 
----
+<br/>
 
-### `> whoami`
+<p>
+  <img src="assets/sec-01.svg" width="100%" alt="01 / THE DEVELOPER" />
+</p>
 
 ```yaml
 user      : Jaswanth Thottadi
@@ -27,90 +25,122 @@ mindset   : Learn. Architect. Ship. Iterate.
 
 Software developer focused on **Java, Data Structures & Algorithms**, and building practical applications across web, mobile, and cloud platforms. I enjoy breaking down complex problems into clean architectures—spanning client-side WebAssembly tooling, encrypted offline-first apps, and AI-assisted backend systems.
 
----
+<br/>
 
-### `> tech_stack`
+<p>
+  <img src="assets/sec-02.svg" width="100%" alt="02 / TECHNOLOGY ARSENAL" />
+</p>
 
-| Category | Technologies |
+| Group | Stack |
 | :--- | :--- |
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=java,python,ts,js,dart&theme=dark" height="36" alt="Java, Python, TypeScript, JavaScript, Dart" /> |
-| **Frontend Development** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" height="36" alt="React, Next.js, Vite, Tailwind CSS, HTML5, CSS3" /> |
-| **Backend Development** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" height="36" alt="FastAPI, Node.js, Express" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,mongodb&theme=dark" height="36" alt="PostgreSQL, Redis, SQLite, MongoDB" /> |
-| **Mobile & Cross-Platform** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio&theme=dark" height="36" alt="Flutter, Kotlin, Android Studio" /> |
-| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,firebase,vscode&theme=dark" height="36" alt="Git, GitHub, GitHub Actions, Docker, Cloudflare, Firebase, VS Code" /> |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=java,python,ts,js,dart&theme=dark" height="34" alt="Java, Python, TypeScript, JavaScript, Dart" /> |
+| **Frontend Development** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" height="34" alt="React, Next.js, Vite, Tailwind CSS, HTML5, CSS3" /> |
+| **Backend Development** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" height="34" alt="FastAPI, Node.js, Express" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,mongodb&theme=dark" height="34" alt="PostgreSQL, Redis, SQLite, MongoDB" /> |
+| **Mobile & Cross-Platform** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio&theme=dark" height="34" alt="Flutter, Kotlin, Android Studio" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,firebase,vscode&theme=dark" height="34" alt="Git, GitHub, GitHub Actions, Docker, Cloudflare, Firebase, VS Code" /> |
 
----
+<br/>
 
-### `> featured_projects`
+<p>
+  <img src="assets/sec-03.svg" width="100%" alt="03 / SELECTED WORKS" />
+</p>
 
-<table>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/thottadijaswanth/CompileX">CompileX</a></strong>
-      &nbsp;—&nbsp; <em>Browser-based online coding platform</em>
-      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/thottadijaswanth/CompileX">Repository</a>
-      &nbsp;·&nbsp; <a href="https://compilex.codeeditor.workers.dev/">Live App</a>
-      <br/><br/>
-      Zero-backend multi-language IDE supporting C, C++, Java, and Python directly in the browser using WebAssembly runtimes (Pyodide, YoWASP Clang, CheerpJ) inside dedicated Web Workers, paired with Monaco Editor, IndexedDB workspace persistence, and an xterm.js virtual terminal.
-      <br/><br/>
-      <code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Monaco Editor</code> <code>WebAssembly</code> <code>Cloudflare Workers</code>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/thottadijaswanth/Memoir">Memoir</a></strong>
-      &nbsp;—&nbsp; <em>Private cross-platform digital journal</em>
-      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/thottadijaswanth/Memoir">Repository</a>
-      &nbsp;·&nbsp; <a href="https://github.com/thottadijaswanth/Memoir/releases/latest">Releases</a>
-      <br/><br/>
-      Offline-first, client-side encrypted personal journaling app for Android and Windows. Secures entries, attachments, and backups locally via SQLite3MultipleCiphers, Argon2id key derivation, and AES-256-GCM cryptography with biometric unlock and private Google Drive App Data sync.
-      <br/><br/>
-      <code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>AES-256-GCM</code> <code>Google Drive API</code>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/thottadijaswanth/ResumeIQ">ResumeIQ</a></strong>
-      &nbsp;—&nbsp; <em>AI-powered resume analysis &amp; ranking platform</em>
-      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/thottadijaswanth/ResumeIQ">Repository</a>
-      &nbsp;·&nbsp; <a href="https://resumeiq-app.onrender.com">Live App</a>
-      <br/><br/>
-      Full-stack candidate screening and resume evaluation platform combining a deterministic 5-pillar scoring engine, ATS compatibility auditing, pgvector semantic similarity search, and optional OpenAI or local Ollama AI reranking.
-      <br/><br/>
-      <code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/thottadijaswanth/DataLens">DataLens</a></strong>
-      &nbsp;—&nbsp; <em>Automated data analytics &amp; intelligence platform</em>
-      &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/thottadijaswanth/DataLens">Repository</a>
-      &nbsp;·&nbsp; <a href="https://datalens-y9zm.onrender.com/">Live App</a>
-      <br/><br/>
-      Open-source analytics workspace for CSV/Excel dataset ingestion, automated data quality scoring, undoable cleaning pipelines, interactive visualizations, statistical hypothesis testing, Scikit-learn modeling, and ReportLab PDF report export.
-      <br/><br/>
-      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Pandas</code> <code>SciPy</code> <code>Scikit-learn</code>
-    </td>
-  </tr>
-</table>
+#### `01` &nbsp; [CompileX](https://github.com/thottadijaswanth/CompileX) — *Browser-based online coding platform*
 
----
+Zero-backend multi-language IDE supporting C, C++, Java, and Python directly in the browser using WebAssembly runtimes (Pyodide, YoWASP Clang, CheerpJ) inside dedicated Web Workers, paired with Monaco Editor, IndexedDB workspace persistence, and an xterm.js virtual terminal.
 
-### `> github_statistics`
+<p>
+  <a href="https://github.com/thottadijaswanth/CompileX"><img src="https://img.shields.io/badge/Repository-Source-090D13?style=flat-square&logo=github&logoColor=00FF88&color=1F2937" alt="CompileX Repository" /></a>
+  <a href="https://compilex.codeeditor.workers.dev/"><img src="https://img.shields.io/badge/Live_Demo-Active-090D13?style=flat-square&logo=cloudflareworkers&logoColor=00E5FF&color=0F766E" alt="CompileX Live Demo" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/WebAssembly-161B22?style=flat-square&logo=webassembly&logoColor=654FF0" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-161B22?style=flat-square&logo=cloudflareworkers&logoColor=F38020" alt="Cloudflare Workers" />
+</p>
+
+<br/>
+
+#### `02` &nbsp; [Memoir](https://github.com/thottadijaswanth/Memoir) — *Private cross-platform digital journal*
+
+Offline-first, client-side encrypted personal journaling app for Android and Windows. Secures entries, attachments, and backups locally via SQLite3MultipleCiphers, Argon2id key derivation, and AES-256-GCM cryptography with biometric unlock and private Google Drive App Data sync.
+
+<p>
+  <a href="https://github.com/thottadijaswanth/Memoir"><img src="https://img.shields.io/badge/Repository-Source-090D13?style=flat-square&logo=github&logoColor=00FF88&color=1F2937" alt="Memoir Repository" /></a>
+  <a href="https://github.com/thottadijaswanth/Memoir/releases/latest"><img src="https://img.shields.io/badge/Releases-Latest-090D13?style=flat-square&logo=github&logoColor=00E5FF&color=0E7490" alt="Memoir Latest Release" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+  <img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/AES--256--GCM-161B22?style=flat-square&logoColor=00FF88" alt="AES-256-GCM" />
+  <img src="https://img.shields.io/badge/Google_Drive_API-161B22?style=flat-square&logo=googledrive&logoColor=4285F4" alt="Google Drive API" />
+</p>
+
+<br/>
+
+#### `03` &nbsp; [ResumeIQ](https://github.com/thottadijaswanth/ResumeIQ) — *AI-powered resume analysis & ranking platform*
+
+Full-stack candidate screening and resume evaluation platform combining a deterministic 5-pillar scoring engine, ATS compatibility auditing, pgvector semantic similarity search, and optional OpenAI or local Ollama AI reranking.
+
+<p>
+  <a href="https://github.com/thottadijaswanth/ResumeIQ"><img src="https://img.shields.io/badge/Repository-Source-090D13?style=flat-square&logo=github&logoColor=00FF88&color=1F2937" alt="ResumeIQ Repository" /></a>
+  <a href="https://resumeiq-app.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-Active-090D13?style=flat-square&logo=render&logoColor=00E5FF&color=0F766E" alt="ResumeIQ Live Demo" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+</p>
+
+<br/>
+
+#### `04` &nbsp; [DataLens](https://github.com/thottadijaswanth/DataLens) — *Automated data analytics & intelligence platform*
+
+Open-source analytics workspace for CSV/Excel dataset ingestion, automated data quality scoring, undoable cleaning pipelines, interactive visualizations, statistical hypothesis testing, Scikit-learn modeling, and ReportLab PDF report export.
+
+<p>
+  <a href="https://github.com/thottadijaswanth/DataLens"><img src="https://img.shields.io/badge/Repository-Source-090D13?style=flat-square&logo=github&logoColor=00FF88&color=1F2937" alt="DataLens Repository" /></a>
+  <a href="https://datalens-y9zm.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-Active-090D13?style=flat-square&logo=render&logoColor=00E5FF&color=0F766E" alt="DataLens Live Demo" /></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/SciPy-161B22?style=flat-square&logo=scipy&logoColor=8CAAE6" alt="SciPy" />
+  <img src="https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
+</p>
+
+<br/>
+
+<p>
+  <img src="assets/sec-04.svg" width="100%" alt="04 / DEVELOPMENT ACTIVITY" />
+</p>
 
 <p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=thottadijaswanth&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&ring_color=00ff88" alt="Jaswanth's GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=thottadijaswanth&hide_border=true&background=0D1117&stroke=1F2937&ring=00FF88&fire=00FF88&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Jaswanth's GitHub Streak" />
+  <img height="168" src="https://github-stats-extended.vercel.app/api?username=thottadijaswanth&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&ring_color=00ff88" alt="Jaswanth's GitHub Stats" />
+  &nbsp;
+  <img height="168" src="https://streak-stats.demolab.com?user=thottadijaswanth&hide_border=true&background=0D1117&stroke=1F2937&ring=00FF88&fire=00FF88&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Jaswanth's GitHub Streak" />
 </p>
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=thottadijaswanth&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9" alt="Top Languages" />
 </p>
 
----
+<br/>
 
-### `> contribution_activity`
+<p>
+  <img src="assets/sec-05.svg" width="100%" alt="05 / CONTRIBUTION MATRIX" />
+</p>
 
 <p align="center">
   <picture>
@@ -120,9 +150,11 @@ Software developer focused on **Java, Data Structures & Algorithms**, and buildi
   </picture>
 </p>
 
----
+<br/>
 
-### `> connect`
+<p>
+  <img src="assets/sec-06.svg" width="100%" alt="06 / LET'S CONNECT" />
+</p>
 
 <div align="center">
 
@@ -134,8 +166,10 @@ Software developer focused on **Java, Data Structures & Algorithms**, and buildi
   <img src="https://img.shields.io/badge/Email-thottadijaswanth26%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email Jaswanth" />
 </a>
 
-<br/><br/>
-
-<sub><code>[ sys.status: online ]</code> &nbsp;·&nbsp; Building practical software, one commit at a time.</sub>
-
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="SYSTEM STATUS: BUILDING | FOCUS: SOFTWARE ENGINEERING | PHILOSOPHY: LEARN · BUILD · IMPROVE" />
+</p>
