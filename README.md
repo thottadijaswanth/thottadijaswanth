@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/thottadijaswanth">
-  <img src="assets/profile-banner.svg" width="100%" alt="Jaswanth Thottadi — Software Developer | Problem Solver" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Jaswanth Thottadi — @thottadijaswanth — Software Developer & Problem Solver" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=640&height=34&lines=%24+java+--+dsa+--+full-stack-engineering;%24+building+web%2C+cross-platform+%26+ai+systems;%24+turning+ideas+into+working+software" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=640&height=32&lines=%24+java+--+dsa+--+full-stack-engineering;%24+building+web%2C+cross-platform+%26+ai+systems;%24+learn.+architect.+ship.+iterate." alt="Typing Animation" />
 
 </div>
 
@@ -15,12 +15,12 @@
 </p>
 
 ```yaml
-user      : Jaswanth Thottadi
-handle    : @thottadijaswanth
-role      : Software Developer & Problem Solver
-core      : Java · Data Structures & Algorithms · Full-Stack Engineering
-interests : Software Development · Problem Solving · AI · Cloud Technologies
-mindset   : Learn. Architect. Ship. Iterate.
+Name      : Jaswanth Thottadi
+Handle    : @thottadijaswanth
+Role      : Software Developer & Problem Solver
+Core      : Java · Data Structures & Algorithms · Full-Stack Engineering
+Interests : Software Development · Problem Solving · AI · Cloud Technologies
+Mindset   : Learn. Architect. Ship. Iterate.
 ```
 
 Software developer focused on **Java, Data Structures & Algorithms**, and building practical applications across web, mobile, and cloud platforms. I enjoy breaking down complex problems into clean architectures—spanning client-side WebAssembly tooling, encrypted offline-first apps, and AI-assisted backend systems.
@@ -33,12 +33,14 @@ Software developer focused on **Java, Data Structures & Algorithms**, and buildi
 
 | Group | Stack |
 | :--- | :--- |
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=java,python,ts,js,dart&theme=dark" height="34" alt="Java, Python, TypeScript, JavaScript, Dart" /> |
-| **Frontend Development** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" height="34" alt="React, Next.js, Vite, Tailwind CSS, HTML5, CSS3" /> |
-| **Backend Development** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" height="34" alt="FastAPI, Node.js, Express" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,mongodb&theme=dark" height="34" alt="PostgreSQL, Redis, SQLite, MongoDB" /> |
-| **Mobile & Cross-Platform** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio&theme=dark" height="34" alt="Flutter, Kotlin, Android Studio" /> |
-| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,firebase,vscode&theme=dark" height="34" alt="Git, GitHub, GitHub Actions, Docker, Cloudflare, Firebase, VS Code" /> |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=java,python,ts,js,dart&theme=dark" height="32" alt="Java, Python, TypeScript, JavaScript, Dart" /> |
+| **Data Structures & Algorithms** | <img src="https://skillicons.dev/icons?i=java&theme=dark" height="32" alt="Java" /> &nbsp; <img src="https://img.shields.io/badge/Arrays_%26_Hashing-161B22?style=flat-square&logoColor=00FF88" alt="Arrays and Hashing" /> <img src="https://img.shields.io/badge/Trees_%26_Graphs-161B22?style=flat-square&logoColor=00E5FF" alt="Trees and Graphs" /> <img src="https://img.shields.io/badge/Dynamic_Programming-161B22?style=flat-square&logoColor=00FF88" alt="Dynamic Programming" /> <img src="https://img.shields.io/badge/Algorithms-161B22?style=flat-square&logoColor=00E5FF" alt="Algorithms" /> |
+| **Frontend Engineering** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" height="32" alt="React, Next.js, Vite, Tailwind CSS, HTML5, CSS3" /> |
+| **Backend Engineering** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" height="32" alt="FastAPI, Node.js, Express" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite,mongodb&theme=dark" height="32" alt="PostgreSQL, Redis, SQLite, MongoDB" /> |
+| **Mobile Development** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,androidstudio&theme=dark" height="32" alt="Flutter, Kotlin, Android Studio" /> |
+| **AI & Cloud Technologies** | <img src="https://skillicons.dev/icons?i=cloudflare,docker,firebase,sklearn&theme=dark" height="32" alt="Cloudflare, Docker, Firebase, Scikit-learn" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" height="32" alt="Git, GitHub, GitHub Actions, VS Code" /> |
 
 <br/>
 
@@ -171,5 +173,5 @@ Open-source analytics workspace for CSV/Excel dataset ingestion, automated data 
 <br/>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="SYSTEM STATUS: BUILDING | FOCUS: SOFTWARE ENGINEERING | PHILOSOPHY: LEARN · BUILD · IMPROVE" />
+  <img src="assets/signature.svg" width="100%" alt="> LEARN > ARCHITECT > SHIP > ITERATE" />
 </p>

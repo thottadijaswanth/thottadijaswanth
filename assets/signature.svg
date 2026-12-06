@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 112" width="860" height="112" role="img" aria-label="LEARN ARCHITECT SHIP ITERATE - Jaswanth Thottadi">
+  <defs>
+    <style>
+      .sig-dot { animation: sigPulse 2.6s ease-in-out infinite; }
+      @keyframes sigPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .sig-dot { animation: none !important; } }
+    </style>
+    <linearGradient id="sigLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.7" />
+      <stop offset="35%" stop-color="#00E5FF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#21262D" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="860" height="1" fill="url(#sigLine)" />
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.6">
+    <text x="16" y="30"><tspan fill="#00FF88">&gt; </tspan><tspan fill="#E2E8F0" font-weight="600">LEARN</tspan></text>
+    <text x="16" y="50"><tspan fill="#00FF88">&gt; </tspan><tspan fill="#E2E8F0" font-weight="600">ARCHITECT</tspan></text>
+    <text x="16" y="70"><tspan fill="#00FF88">&gt; </tspan><tspan fill="#00E5FF" font-weight="600">SHIP</tspan></text>
+    <text x="16" y="90"><tspan fill="#00FF88">&gt; </tspan><tspan fill="#00FF88" font-weight="700">ITERATE</tspan></text>
+  </g>
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">
+    <circle class="sig-dot" cx="722" cy="54" r="3" fill="#00FF88" />
+    <text x="848" y="58" fill="#64748B">SYSTEM :: <tspan fill="#00FF88">BUILDING</tspan></text>
+    <text x="848" y="78" fill="#475569">@thottadijaswanth &#x00B7; software engineering</text>
+  </g>
+</svg>
